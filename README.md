@@ -37,3 +37,4 @@ Repos I grabbed because the original was abandoned, paywalled, or wouldn't take 
 | [OpnForm](https://github.com/mon5termatt/OpnForm) | Self-hosted form builder minus the license phone-home. |
 | [ebay_total_cost_display](https://github.com/mon5termatt/ebay_total_cost_display) | Dead eBay "price + shipping" extension. Dragged it onto Manifest V3 so it still works. |
 | [SV08-Community](https://github.com/mon5termatt/SV08-Community) | Sovol said they wouldn't put community changes on their GitHub. I did. |
+| [BambuStudio-archive](https://github.com/mon5termatt/BambuStudio-archive) | Bambu Lab is pulling v2.8.4 and earlier installers on December 28. I kept the releases. |
